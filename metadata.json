@@ -1,0 +1,7 @@
+{
+  "name": "CertificaSafe",
+  "description": "Sistema angolano de emissão e validação de credenciais seguro e offline, desenvolvido pela TECHSTAR By CCTL.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
